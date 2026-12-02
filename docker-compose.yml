@@ -1,0 +1,10 @@
+services:
+  siyuan:
+    image: b3log/siyuan:v3.8.12
+    restart: unless-stopped
+    ports:
+      - "35541:6806"
+    volumes:
+      - ./workspace:/siyuan/workspace
+    security_opt:
+      - no-new-privileges:true
